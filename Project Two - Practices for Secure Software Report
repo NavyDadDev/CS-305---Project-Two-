@@ -1,0 +1,121 @@
+Developer 
+
+Sammy Smith 
+
+ 
+
+Algorithm Cipher 
+
+ 
+
+For Artemis Financial, I recommend using SHA-256 as the cryptographic hash algorithm. The company wants to verify that data has not been changed while it is being transferred, and SHA-256 provides a secure way to do that through checksum verification. SHA-256 is widely used in the security industry and is considered a reliable method for protecting data integrity. 
+
+ 
+
+SHA-256 is a member of the SHA-2 family of cryptographic hash functions. It takes data of any size and converts it into a fixed 256-bit hash value. The purpose of the hash is to create a unique digital fingerprint of the data. If the data changes, even by a single character, the hash value changes as well. This makes it useful for verifying that information has not been altered during transmission. 
+
+ 
+
+A hash function creates a fixed-length output from an input value. SHA-256 always produces a 256-bit hash regardless of how large or small the original data is. The resulting hash is represented as a 64-character hexadecimal string. 
+
+One advantage of SHA-256 is that it is extremely difficult to generate two different pieces of data that produce the same hash value. This helps protect against tampering and provides confidence that the received data matches the original data. 
+
+SHA-256 differs from encryption algorithms because it does not use encryption keys. Instead, it creates a unique hash value that can be used to verify data integrity. 
+
+Symmetric encryption uses one key for both encryption and decryption. Common examples include AES-128 and AES-256. Asymmetric encryption uses a public key and a private key, such as RSA. These methods are often used together to secure online communications. 
+
+Random numbers are also important in cybersecurity because they are used when generating encryption keys, certificates, and digital signatures. In this project, random values are used when creating the self-signed certificate for secure HTTPS communication. 
+
+Over time, older algorithms such as MD5, SHA-1, and DES have become less secure as vulnerabilities were discovered. As technology has improved, stronger algorithms have replaced them. 
+
+Today, SHA-256 is one of the most commonly used hash algorithms because it provides strong security and is trusted by organizations around the world. It is used for data verification, digital signatures, SSL/TLS certificates, and many other security applications. 
+
+For Artemis Financial, SHA-256 is an appropriate choice because it provides a secure checksum that helps verify data integrity while supporting the company's goal of protecting sensitive financial information. 
+
+I selected SHA-256 because it is a well-established industry standard that provides strong protection against data tampering. The algorithm allows Artemis Financial to generate checksums that can be used to verify that information has not been altered during transmission. When combined with HTTPS and digital certificates, SHA-256 helps create a more secure environment for transmitting sensitive financial data. 
+
+ 
+
+ 
+
+Certificate Generation 
+
+ 
+
+ 
+
+ 
+
+Deploy Cipher 
+
+ 
+
+ 
+
+ 
+
+Secure Communications  
+
+https://localhost:8443/hash 
+
+ 
+
+ 
+
+ 
+
+Secondary Testing 
+
+ 
+
+ 
+
+ 
+
+ 
+
+Functional Testing 
+
+I manually reviewed the Artemis Financial application to identify syntactical, logical, and security vulnerabilities. After refactoring the code, I verified that the application compiled and executed without errors in Eclipse. Testing confirmed that the SHA-256 checksum functionality worked correctly and generated a unique hash value from the input string. 
+
+I also tested the application's logic by accessing the /hash endpoint and verifying that the checksum output matched the expected results. In addition, I confirmed that secure HTTPS communication was functioning properly by accessing the application through https://localhost:8443/hash using the self-signed certificate generated during the project. 
+
+From a security perspective, I reviewed the application for vulnerabilities related to data integrity and secure communications. The implementation of SHA-256 hashing helped address data verification requirements, while the HTTPS configuration added encryption for data transmitted between the client and server. Functional testing confirmed that the application operated correctly after these security enhancements were implemented. 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+Summary 
+
+ 
+
+During this project, I refactored the Artemis Financial application to improve security and protect sensitive financial information. Several areas of security were addressed, including secure communications, data integrity verification, certificate management, dependency analysis, and vulnerability testing. These improvements align with the vulnerability assessment process by identifying security risks, implementing security controls, testing the application, and reviewing the results. 
+
+One of the primary security improvements was the implementation of a SHA-256 cryptographic hash algorithm to generate checksums. This allows data integrity to be verified by ensuring that data has not been modified during transmission. Another important improvement was the creation of a self-signed certificate and the configuration of HTTPS communication using SSL/TLS. This change encrypted communications between the client and server and provided a more secure method for transmitting data. 
+
+Additional layers of security were added through testing and vulnerability assessment. Manual functional testing was performed to verify that the application executed properly and that the checksum functionality worked as intended. The OWASP Dependency-Check tool was also used to analyze the application's dependencies for known vulnerabilities. Reviewing these results provided insight into potential security risks associated with third-party libraries and demonstrated the importance of ongoing security monitoring and maintenance. 
+
+Overall, the refactored application successfully implemented secure coding practices, secure communications, cryptographic hashing, and security testing procedures. These enhancements improved the application's security posture while supporting Artemis Financial's goal of protecting customer financial information. 
+
+ 
+
+ 
+
+Industry Standard Best Practices 
+
+ 
+
+To improve the security of the Artemis Financial application, I followed several industry-standard secure coding practices. One of the most important improvements was implementing the SHA-256 hashing algorithm to generate checksums and verify data integrity. This helps ensure that data has not been modified during transmission. I also generated a self-signed certificate and configured HTTPS communication to encrypt data exchanged between the client and server. These changes help protect sensitive financial information from unauthorized access while data is in transit. 
+
+I also maintained the application's existing security by testing the refactored code after each major change and reviewing the application for syntactical, logical, and security issues. In addition, I used the OWASP Dependency-Check tool to analyze third-party dependencies for known vulnerabilities. This allowed me to identify potential security risks associated with outdated libraries and better understand areas that may require future updates. 
+
+Applying industry-standard secure coding practices provides significant value to an organization because it helps reduce security risks, protect customer information, and improve system reliability. Security testing, encrypted communications, vulnerability scanning, and secure hashing all contribute to a stronger security posture. By following these practices, Artemis Financial can better protect sensitive financial data and reduce the likelihood of security incidents that could negatively affect the company and its customers. 
+
+ 
